@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>App notas personales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✅✒️Mis Notas Personales</h1>
+        <form id="notaForm">
+            <input type="text" id="tituloInput" placeholder="Título de la nota" required>
+            <textarea id="contenidoInput" placeholder="Escribe el contenido aquí..." required></textarea>
+            <button type="submit" id="btnAgregar">Agregar Nota</button>
+        </form>
+
+        <div id="listaNotas"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
